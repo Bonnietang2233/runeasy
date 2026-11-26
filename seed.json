@@ -1,0 +1,554 @@
+{
+ "products/d-ele-jing": {
+  "brand": "淨極勁",
+  "name": "勁元素加鹽葡萄糖 (10粒/包)",
+  "phase": "during",
+  "category": "electrolyte",
+  "carbsG": 4,
+  "sodiumMg": 120,
+  "proteinG": 0,
+  "price": 180,
+  "packSize": 10,
+  "stockQty": 999,
+  "img": "img/p/d-ele-jing.webp",
+  "url": "https://www.love-hahealth.com/products/gigijing-glucose-2"
+ },
+ "products/d-gel-bg-caf": {
+  "brand": "BananaGo 能量蕉",
+  "name": "天然能量膠 - 咖啡因",
+  "phase": "during",
+  "category": "gel",
+  "carbsG": 24,
+  "sodiumMg": 110,
+  "proteinG": 1,
+  "price": 80,
+  "packSize": 1,
+  "stockQty": 999,
+  "img": "img/p/d-gel-bg-caf.webp",
+  "url": "https://banana-go.com/"
+ },
+ "products/d-gel-bg-cocoa": {
+  "brand": "BananaGo 能量蕉",
+  "name": "天然能量膠 - 海鹽可可",
+  "phase": "during",
+  "category": "gel",
+  "carbsG": 25,
+  "sodiumMg": 160,
+  "proteinG": 1,
+  "price": 80,
+  "packSize": 1,
+  "stockQty": 999,
+  "img": "img/p/d-gel-bg-cocoa.webp",
+  "url": "https://banana-go.com/"
+ },
+ "products/d-gel-bg-orig": {
+  "brand": "BananaGo 能量蕉",
+  "name": "天然能量膠 - 原味",
+  "phase": "during",
+  "category": "gel",
+  "carbsG": 24,
+  "sodiumMg": 110,
+  "proteinG": 1,
+  "price": 75,
+  "packSize": 1,
+  "stockQty": 999,
+  "img": "img/p/d-gel-bg-orig.webp",
+  "url": "https://banana-go.com/"
+ },
+ "products/d-gel-ga4": {
+  "brand": "GA 黃金甲",
+  "name": "【GA GEL】4號太空能量膠 (小銀膠)",
+  "phase": "during",
+  "category": "gel",
+  "carbsG": 26,
+  "sodiumMg": 80,
+  "proteinG": 1,
+  "price": 65,
+  "packSize": 1,
+  "stockQty": 999,
+  "img": "img/p/d-gel-ga4.webp",
+  "url": "https://www.galife.com.tw/products"
+ },
+ "products/d-gel-upfast": {
+  "brand": "UP 運動吃沛",
+  "name": "FAST 能量果膠",
+  "phase": "during",
+  "category": "gel",
+  "carbsG": 25,
+  "sodiumMg": 100,
+  "proteinG": 0,
+  "price": 65,
+  "packSize": 1,
+  "stockQty": 999,
+  "img": "img/p/d-gel-upfast.webp",
+  "url": "https://www.upsports.tw/"
+ },
+ "products/d-gel-upflow": {
+  "brand": "UP 運動吃沛",
+  "name": "FAST FLOW 果膠 - 芒果青風味",
+  "phase": "during",
+  "category": "gel",
+  "carbsG": 23,
+  "sodiumMg": 95,
+  "proteinG": 0,
+  "price": 55,
+  "packSize": 1,
+  "stockQty": 999,
+  "img": "img/p/d-gel-upflow.webp",
+  "url": "https://www.upsports.tw/"
+ },
+ "products/p-caf-32gi": {
+  "brand": "32Gi",
+  "name": "咖啡因能量包 (12包/盒・100mg咖啡因)",
+  "phase": "pre",
+  "category": "bar",
+  "carbsG": 4,
+  "sodiumMg": 0,
+  "proteinG": 0,
+  "price": 500,
+  "packSize": 12,
+  "stockQty": 999,
+  "caffeineMg": 100,
+  "img": "img/p/p-caf-32gi.webp",
+  "url": "https://www.monkeyway.net/32gi"
+ },
+ "products/p-caf-raceon": {
+  "brand": "RACE ON 銳速",
+  "name": "耐力8小時神充電包 (雙速咖啡因雙層錠x2)",
+  "phase": "pre",
+  "category": "bar",
+  "carbsG": 1,
+  "sodiumMg": 0,
+  "proteinG": 0,
+  "price": 169,
+  "packSize": 2,
+  "stockQty": 999,
+  "img": "img/p/p-caf-raceon.webp",
+  "url": "https://www.raceon.com.tw/zh-TW"
+ },
+ "products/p-ele-raceon": {
+  "brand": "RACE ON 銳速",
+  "name": "保水6小時神補水包 2.0 (水動能PLUS鋅x3)",
+  "phase": "pre",
+  "category": "electrolyte",
+  "carbsG": 13,
+  "sodiumMg": 380,
+  "proteinG": 0,
+  "price": 139,
+  "packSize": 3,
+  "stockQty": 999,
+  "img": "img/p/p-ele-raceon.webp",
+  "url": "https://www.raceon.com.tw/zh-TW"
+ },
+ "products/r-amino-ga-ct": {
+  "brand": "GA 黃金甲",
+  "name": "【捷】核糖超能力捷凍『CT鐵人限定版』(2入組)",
+  "phase": "during",
+  "category": "amino",
+  "carbsG": 12,
+  "sodiumMg": 50,
+  "proteinG": 3,
+  "price": 168,
+  "packSize": 2,
+  "stockQty": 999,
+  "img": "img/p/r-amino-ga-ct.webp",
+  "url": "https://www.galife.com.tw/products"
+ },
+ "products/r-cherry-king": {
+  "brand": "櫻桃王 Cherry King",
+  "name": "100%天然蒙特羅西濃縮酸櫻桃汁 隨手包",
+  "phase": "post",
+  "category": "tart_cherry",
+  "carbsG": 22,
+  "sodiumMg": 10,
+  "proteinG": 1,
+  "price": 80,
+  "packSize": 1,
+  "stockQty": 999,
+  "img": "img/p/r-cherry-king.webp",
+  "url": "https://www.kingorchardstw.com/zh-TW/products/tartcherryjuicepackets-20221226094955"
+ },
+ "articles/a-caf": {
+  "order": 3,
+  "tag": "咖啡因",
+  "kind": "咖啡因",
+  "cats": [
+   "bar"
+  ],
+  "mins": 2,
+  "title": "咖啡因：什麼時候吃最有效，上限在哪裡",
+  "summary": "每公斤約 3 mg 的咖啡因就能幫助耐力表現，吃更多不會更有效，副作用反而變多。",
+  "body": "國際運動營養學會（ISSN）的立場聲明指出，每公斤體重 3～6 mg 的咖啡因可以提升耐力表現。對市民跑者來說，從低的那一端開始就夠了：60 公斤的人大約是 180 mg。\n\n時機有兩種常見做法：起跑前 30～60 分鐘吃，或是留到比賽後段（大約 60～75% 賽程）最容易撞牆的時候。\n\n要注意全天總量，包含早上的咖啡。過量可能心悸、手抖、腸胃不適，晚上也會睡不好。平常不喝咖啡的人、對咖啡因敏感的人，不要比賽當天才第一次嘗試。",
+  "refs": [
+   {
+    "t": "International society of sports nutrition position stand: caffeine and exercise performance",
+    "s": "Guest et al., JISSN, 2021",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7777221",
+    "n": "每公斤 3～6 mg 咖啡因可提升耐力；最常見在運動前 60 分鐘吃；9 mg/kg 這類高劑量副作用多。"
+   }
+  ]
+ },
+ "articles/a-gel": {
+  "order": 1,
+  "tag": "能量膠",
+  "kind": "能量補給",
+  "cats": [
+   "gel"
+  ],
+  "mins": 3,
+  "title": "能量膠怎麼選？先看碳水、鈉與糖的種類",
+  "summary": "一包能量膠大約 20～30 g 碳水。選膠先看三件事：碳水量、鈉含量，還有是不是雙源糖。",
+  "body": "能量膠是把碳水化合物濃縮成一小包，讓你在跑步中快速補充能量。市面上大多數一包在 20～30 g 碳水之間。\n\n第一看碳水量。美國運動醫學會（ACSM）與國際運動營養學會（ISSN）的指引建議，運動超過一小時，每小時補 30～60 g；超過兩個半小時，可以拉到 60～90 g。用你的配速算出總時間，就知道要幾包。\n\n第二看鈉。流汗多、天氣熱的人，可以選鈉含量高一點的口味，減少另外吃鹽錠的次數。\n\n第三看糖的種類。腸道吸收葡萄糖的速度有上限，大約每小時 60 g。「雙源」配方把葡萄糖加上果糖，走兩條不同的吸收路徑，每小時要吃超過 60 g 時，比較不容易脹氣、反胃。\n\n最後，不管哪一款，都要配水吃，而且一定要先在練習時試過。",
+  "refs": [
+   {
+    "t": "Carbohydrate and exercise performance: the role of multiple transportable carbohydrates",
+    "s": "Jeukendrup, Curr Opin Clin Nutr Metab Care, 2010",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/20574242/",
+    "n": "葡萄糖加果糖的外源碳水氧化率，比只吃葡萄糖高最多 65%，長時間耐力運動更有利。"
+   },
+   {
+    "t": "Superior endurance performance with ingestion of multiple transportable carbohydrates",
+    "s": "Currell & Jeukendrup, Med Sci Sports Exerc, 2008",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/18202575/",
+    "n": "同樣每分鐘 1.8 g 碳水，葡萄糖＋果糖（2:1）比只喝葡萄糖的計時表現更好。"
+   },
+   {
+    "t": "Multiple Transportable Carbohydrates and Their Benefits (SSE #108)",
+    "s": "Gatorade Sports Science Institute, 2013",
+    "u": "https://www.gssiweb.org/en/sports-science-exchange/Article/sse-108-multiple-transportable-carbohydrates-and-their-benefits",
+    "n": "科普整理：雙源碳水每分鐘可氧化約 1.75 g，建議用在 2.5 小時以上的運動。"
+   },
+   {
+    "t": "Nutrition and Athletic Performance (joint position statement)",
+    "s": "Academy of Nutrition and Dietetics, Dietitians of Canada, ACSM, 2016",
+    "u": "https://doi.org/10.1016/j.jand.2015.12.006",
+    "n": "三大機構的聯合立場：運動前、中、後的飲食、水分與補充品建議。"
+   }
+  ]
+ },
+ "articles/a-gut": {
+  "order": 7,
+  "tag": "練胃",
+  "kind": "腸胃與練習",
+  "cats": [
+   "gel",
+   "amino"
+  ],
+  "mins": 2,
+  "title": "練胃：比賽要吃的，先在練習吃過",
+  "summary": "腸胃也能訓練。長距離練習照比賽的節奏吃補給，比賽當天才不會出意外。",
+  "body": "很多人比賽時胃不舒服，不是補給品不好，而是平常從來沒有邊跑邊吃。研究發現，腸道吸收碳水的能力是可以透過重複練習提升的。\n\n做法很簡單：每週的長距離練習，就照比賽的節奏吃一樣的品牌、口味和份量。從每小時 30～40 g 開始，幾週後慢慢往上加。\n\n順便記下吃完的感覺：有沒有脹氣、想吐、想上廁所。這些紀錄比任何推薦都準，因為是你自己的身體告訴你的。\n\n比賽當天的黃金守則只有一句：不要吃任何沒在練習試過的東西。",
+  "refs": [
+   {
+    "t": "Training the Gut for Athletes",
+    "s": "Jeukendrup, Sports Medicine, 2017",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5371619",
+    "n": "腸胃可以透過練習適應：平常就邊跑邊吃，可以改善吸收、減少不適。"
+   }
+  ]
+ },
+ "articles/a-load": {
+  "order": 5,
+  "tag": "賽前",
+  "kind": "賽前準備",
+  "cats": [],
+  "mins": 2,
+  "title": "賽前三天肝醣超補怎麼吃",
+  "summary": "全馬前 36～48 小時，每公斤體重吃 8～10 g 碳水，把肝醣存滿。",
+  "body": "肝醣超補（carb loading）是在比賽前幾天提高碳水化合物的比例，讓肌肉存進更多肝醣。運動營養指引建議在超過 90 分鐘的比賽前 36～48 小時，每天每公斤體重吃 10～12 g 碳水；市民跑者從 8～10 g 開始比較好做到。\n\n實際做法：飯、麵、吐司、貝果、香蕉佔每一餐的大部分，減少油炸、高纖的蔬菜、豆類，避免比賽當天腸胃負擔太大。\n\n體重可能會增加 1～2 公斤，這是正常的，因為肝醣會連帶存一些水分。半馬以下不用刻意超補，前一天正常偏多碳水就好。",
+  "refs": [
+   {
+    "t": "Nutrition strategies for the marathon: fuel for training and racing",
+    "s": "Burke, Sports Medicine, 2007",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/17465604/",
+    "n": "賽前 36～48 小時每天每公斤 10～12 g 碳水，搭配減量訓練，可以提升馬拉松表現。"
+   },
+   {
+    "t": "Dietary Carbohydrate and the Endurance Athlete: Contemporary Perspectives (SSE #231)",
+    "s": "Gatorade Sports Science Institute",
+    "u": "https://www.gssiweb.org/en/research/Article/dietary-carbohydrate-and-the-endurance-athlete-contemporary-perspectives",
+    "n": "賽前 1～4 小時吃每公斤 1～4 g 碳水；超過 60 分鐘的運動，每小時補 30～90 g。"
+   },
+   {
+    "t": "International society of sports nutrition position stand: nutrient timing",
+    "s": "Kerksick et al., JISSN, 2017",
+    "u": "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0189-4",
+    "n": "每天每公斤 8～12 g 的高碳水飲食可以把肝醣存滿。"
+   }
+  ]
+ },
+ "articles/a-rec": {
+  "order": 6,
+  "tag": "賽後",
+  "kind": "賽後恢復",
+  "cats": [
+   "tart_cherry",
+   "recovery"
+  ],
+  "mins": 2,
+  "title": "賽後黃金 30 分鐘：碳水與蛋白質 3:1",
+  "summary": "完賽後盡快補充碳水和蛋白質，比例約 3:1～4:1，幫肌肉開始修復。",
+  "body": "跑完全馬，肝醣幾乎用光，肌肉也有很多微小損傷。完賽後 30 分鐘內補充碳水加蛋白質，可以加快肝醣回補、開始修復。\n\n常見的建議比例是碳水：蛋白質約 3:1～4:1。以 60 公斤的人來說，大約是 60 g 碳水配 15～20 g 蛋白質。一罐巧克力牛奶加一個飯糰、一顆茶葉蛋，就很接近了。\n\n酸櫻桃汁富含多酚，有幾個研究發現在高強度運動前後飲用，可以減輕肌肉痠痛，是不錯的輔助選擇，但不能取代正餐。\n\n接下來一到兩小時內，再好好吃一餐，並依體重變化補水：每少 1 公斤，大約補 1.5 公升。",
+  "refs": [
+   {
+    "t": "International society of sports nutrition position stand: nutrient timing",
+    "s": "Kerksick et al., JISSN, 2017",
+    "u": "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0189-4",
+    "n": "要快速回補肝醣，可每小時吃每公斤 1.2 g 碳水，或碳水 0.8 g＋蛋白質 0.2～0.4 g。"
+   },
+   {
+    "t": "Influence of tart cherry juice on indices of recovery following marathon running",
+    "s": "Howatson et al., Scand J Med Sci Sports, 2010",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/19883392/",
+    "n": "20 名馬拉松跑者賽前後喝酸櫻桃汁，肌力恢復較快、發炎指標較低。"
+   },
+   {
+    "t": "Efficacy of tart cherry juice in reducing muscle pain during running",
+    "s": "Kuehl et al., JISSN, 2010",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/20459662/",
+    "n": "長距離接力賽跑者喝酸櫻桃汁，賽後疼痛增加較少。"
+   }
+  ]
+ },
+ "articles/a-salt": {
+  "order": 2,
+  "tag": "電解質",
+  "kind": "電解質與水分",
+  "cats": [
+   "electrolyte"
+  ],
+  "mins": 3,
+  "title": "電解質與鹽錠：誰需要、補多少",
+  "summary": "汗水帶走的主要是鈉。流汗多、跑超過兩小時的人，最需要另外補鹽。",
+  "body": "每個人流汗的量和汗裡的鹽分差很多。如果你跑完衣服、帽子會出現白白的鹽漬，就是「鹹汗型」跑者，需要的鈉比一般人多。\n\n一般建議是每小時 300～500 mg 鈉，大流汗的人可以拉到 600～800 mg。能量膠本身會有一些鈉，不夠的部分再用鹽錠、電解質飲補。\n\n補鈉的目的主要是維持體液平衡。另一個常被忽略的風險是「低血鈉」：只狂喝白開水、不補鹽，反而可能頭暈、噁心。\n\n至於抽筋，原因很多，肌肉疲勞是很大的因素。補鹽有幫助，但不是萬靈丹，平常的肌力訓練一樣重要。",
+  "refs": [
+   {
+    "t": "Sweating Rate and Sweat Sodium Concentration in Athletes",
+    "s": "Baker, Sports Medicine, 2017",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/28332116/",
+    "n": "每個人的流汗量和汗中鈉濃度差很多，補水補鹽應該個人化。"
+   },
+   {
+    "t": "Statement of the 3rd International Exercise-Associated Hyponatremia Consensus Development Conference",
+    "s": "Hew-Butler et al., Br J Sports Med, 2015",
+    "u": "https://bjsm.bmj.com/content/49/22/1432.long",
+    "n": "運動相關低血鈉主要來自喝太多水，建議依口渴感喝水。"
+   }
+  ]
+ },
+ "articles/a-wall": {
+  "order": 4,
+  "tag": "撞牆",
+  "kind": "能量補給",
+  "cats": [
+   "gel"
+  ],
+  "mins": 3,
+  "title": "為什麼會撞牆？肝醣與補給節奏",
+  "summary": "全馬 30 公里左右的撞牆，大多是肝醣用光了。提早、規律地補碳水，是最有效的預防。",
+  "body": "身體儲存碳水的形式叫肝醣，放在肌肉和肝臟裡，大約夠跑 90～120 分鐘的中高強度。用完之後，身體只能靠燃脂為主，速度會突然掉下來，腳像灌了鉛，這就是「撞牆」。\n\n全馬跑者最常在 30～35 公里撞牆，因為那時候剩下的肝醣最少。\n\n預防有三件事：賽前幾天做肝醣超補，把油箱加滿；跑中從前半小時就開始小量、規律地補碳水，不要等餓了才吃；配速不要開太快，太快會燒掉更多肝醣。\n\n「每 30 分鐘一個檢核點」就是為了把碳水平均分散，讓血糖一直維持在穩定的狀態。",
+  "refs": [
+   {
+    "t": "Metabolic Factors Limiting Performance in Marathon Runners",
+    "s": "Rapoport, PLoS Computational Biology, 2010",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2958805",
+    "n": "用數學模型估算肝醣何時耗盡，說明配速與賽中補碳水如何避免撞牆。"
+   },
+   {
+    "t": "Nutrition strategies for the marathon: fuel for training and racing",
+    "s": "Burke, Sports Medicine, 2007",
+    "u": "https://pubmed.ncbi.nlm.nih.gov/17465604/",
+    "n": "肝醣是馬拉松的關鍵燃料，足夠的肝醣讓跑者能維持配速更久。"
+   }
+  ]
+ },
+ "races/taipei": {
+  "name": "2026 臺北馬拉松",
+  "date": "2026-12-20",
+  "dist": 42.195,
+  "runners": 28000,
+  "sponsors": [
+   "Betery 好能補給",
+   "淨極勁"
+  ]
+ },
+ "races/sml": {
+  "name": "日月潭環湖賽（約 29K，示範）",
+  "date": "",
+  "dist": 28.9,
+  "runners": 5000,
+  "sponsors": [
+   "GA 黃金甲",
+   "BananaGo 能量蕉",
+   "UP 運動吃沛",
+   "RACE ON 銳速",
+   "櫻桃王 Cherry King"
+  ]
+ },
+ "products/d-gel-betery-pro": {
+  "brand": "Betery 好能補給",
+  "name": "Betery 能量果膠PRO-葡萄柚風味 (10入/盒)",
+  "phase": "during",
+  "category": "gel",
+  "carbsG": 30,
+  "sodiumMg": 0,
+  "proteinG": 0,
+  "price": 649,
+  "packSize": 10,
+  "stockQty": 999,
+  "priority": 0.9,
+  "dualSource": true,
+  "url": "https://24h.pchome.com.tw/prod/DBBZ5D-A900JDA36",
+  "blurb": "2026 臺北馬拉松指定能量果膠；果凍膠狀質地、葡萄糖：果糖 2:1、添加麩醯胺酸",
+  "img": "img/p/d-gel-betery-pro-original.webp"
+ },
+ "products/r-betery-jelly": {
+  "brand": "Betery 好能補給",
+  "name": "Betery 運動綜合機能果凍 (2入體驗組)",
+  "phase": "post",
+  "category": "recovery",
+  "carbsG": 49,
+  "sodiumMg": 1015,
+  "proteinG": 0,
+  "price": 190,
+  "packSize": 2,
+  "stockQty": 999,
+  "priority": 0.6,
+  "url": "https://betery.com.tw/products/9mo2sNbNggGFrZ9HfSd5eUv5",
+  "blurb": "每包 180 g、196 大卡、鈉 1015 mg；添加檸檬酸、酸櫻桃、蜂王乳",
+  "img": "img/p/r-betery-jelly.webp"
+ },
+ "products/d-gel-betery-pro-original": {
+  "brand": "Betery 好能補給",
+  "name": "Betery 能量果膠PRO-原味 (10入/盒)",
+  "phase": "during",
+  "category": "gel",
+  "carbsG": 30,
+  "sodiumMg": 0,
+  "proteinG": 0,
+  "price": 649,
+  "packSize": 10,
+  "stockQty": 999,
+  "priority": 0.95,
+  "dualSource": true,
+  "img": "img/p/d-gel-betery-pro-original.webp",
+  "url": "https://betery.com.tw/products/betery-energy-gel-pro",
+  "blurb": "2026 臺北馬拉松指定能量果膠；無果汁調味、清甜好吞，添加麩醯胺酸"
+ },
+ "products/d-gel-betery-pro-sarsaparilla": {
+  "brand": "Betery 好能補給",
+  "name": "Betery 能量果膠PRO-沙士風味 (10入/盒)",
+  "phase": "during",
+  "category": "gel",
+  "carbsG": 30,
+  "sodiumMg": 0,
+  "proteinG": 0,
+  "price": 649,
+  "packSize": 10,
+  "stockQty": 999,
+  "priority": 0.85,
+  "dualSource": true,
+  "url": "https://betery.com.tw/products/betery-energy-gel-pro-sarsaparilla",
+  "blurb": "2026 臺北馬拉松指定能量果膠；沙士風味，果凍膠狀質地",
+  "img": "img/p/d-gel-betery-pro-sarsaparilla.webp"
+ },
+ "products/d-gel-betery-pro-trial": {
+  "brand": "Betery 好能補給",
+  "name": "Betery 能量果膠PRO體驗組 (6入)",
+  "phase": "during",
+  "category": "gel",
+  "carbsG": 30,
+  "sodiumMg": 0,
+  "proteinG": 0,
+  "price": 350,
+  "packSize": 6,
+  "stockQty": 999,
+  "priority": 0.7,
+  "dualSource": true,
+  "url": "https://betery.com.tw/",
+  "blurb": "想先試口味的小包裝",
+  "img": "img/p/d-gel-betery-pro-original.webp"
+ },
+ "products/d-gel-betery-orange": {
+  "brand": "Betery 好能補給",
+  "name": "Betery 能量果膠-香橙蜜桃 (10入/盒)",
+  "phase": "during",
+  "category": "gel",
+  "carbsG": 30,
+  "sodiumMg": 0,
+  "proteinG": 0,
+  "price": 550,
+  "packSize": 10,
+  "stockQty": 999,
+  "priority": 0.6,
+  "dualSource": true,
+  "url": "https://betery.com.tw/products/jh11f1rvLrGzM9UfbbXxwGSM",
+  "blurb": "每包 45 g 提供 30 g 碳水，葡萄糖：果糖 2:1，添加核醣、牛磺酸與鎂",
+  "img": "img/p/d-gel-betery-orange.webp"
+ },
+ "products/d-gel-betery-saltberry": {
+  "brand": "Betery 好能補給",
+  "name": "Betery 能量果膠-海鹽醋莓 (10入/盒)",
+  "phase": "during",
+  "category": "gel",
+  "carbsG": 30,
+  "sodiumMg": 0,
+  "proteinG": 0,
+  "price": 649,
+  "packSize": 10,
+  "stockQty": 999,
+  "priority": 0.6,
+  "dualSource": true,
+  "img": "img/p/d-gel-betery-saltberry.webp",
+  "url": "https://betery.com.tw/products/tcMPwyHRwtjAdFJcNwCe6nz7",
+  "blurb": "每包 45 g 提供 30 g 碳水，葡萄糖：果糖 2:1，添加核醣、牛磺酸與鎂"
+ },
+ "products/d-elec-betery-caps": {
+  "brand": "Betery 好能補給",
+  "name": "Betery 電解質膠囊 (90顆/瓶)",
+  "phase": "during",
+  "category": "electrolyte",
+  "carbsG": 0,
+  "sodiumMg": 0,
+  "proteinG": 0,
+  "price": 649,
+  "packSize": 90,
+  "stockQty": 999,
+  "priority": 0.5,
+  "url": "https://24h.pchome.com.tw/prod/DBBZ5D-A900JDA5M",
+  "blurb": "品牌說明：2 顆的鈉約等於 1.5 瓶運動飲料；每顆鈉含量待品牌提供",
+  "img": "img/p/d-elec-betery-caps.webp"
+ },
+ "products/r-betery-jelly-20": {
+  "brand": "Betery 好能補給",
+  "name": "Betery 運動綜合機能果凍 (20入)",
+  "phase": "post",
+  "category": "recovery",
+  "carbsG": 49,
+  "sodiumMg": 1015,
+  "proteinG": 0,
+  "price": 1749,
+  "packSize": 20,
+  "stockQty": 999,
+  "priority": 0.3,
+  "url": "https://betery.com.tw/products/9mo2sNbNggGFrZ9HfSd5eUv5",
+  "blurb": "每包 180 g、196 大卡、鈉 1015 mg；整箱裝",
+  "img": "img/p/r-betery-jelly.webp"
+ },
+ "products/p-betery-endurance": {
+  "brand": "Betery 好能補給",
+  "name": "Betery 耐力甜膠囊 3件組 (15顆/袋×3)",
+  "phase": "pre",
+  "category": "amino",
+  "carbsG": 0,
+  "sodiumMg": 0,
+  "proteinG": 0,
+  "price": 1080,
+  "packSize": 3,
+  "stockQty": 999,
+  "priority": 0.3,
+  "img": "img/p/p-betery-endurance.webp",
+  "url": "https://betery.com.tw/products/sEDdW29T9CPYaz5SDX6sUwV4",
+  "blurb": "甜菜根萃取等植萃夾心軟糖，賽前幾天開始吃；無咖啡因、全素"
+ }
+}
